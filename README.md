@@ -2,7 +2,7 @@
 
 > 大家替换一下名字和树顶的物品就可以发给你想发的人啦
 
-仿参考视频制作的 3D 粒子圣诞树单页视觉。纯 HTML / CSS / JS，无构建步骤：渲染基于本地打包的 three.js（WebGL + Bloom 后期）。
+  3D 粒子圣诞树单页视觉。纯 HTML / CSS / JS，无构建步骤：渲染基于本地打包的 three.js（WebGL + Bloom 后期）。
 
 ## 目录
 
@@ -90,4 +90,4 @@ node tools/build-dist.mjs          # 生成 dist/site/ 与 dist/noel-aurora.html
 
 ## 说明
 
-参考视频为 1920x1080 / 30fps 约 30s 的粒子圣诞树视觉录屏，本实现按相同叙事节奏与视觉风格用 WebGL 重新绘制，无任何视频/图片素材依赖；仅背景音乐使用《Mistletoe》音频文件。
+本项目叙事节奏与视觉风格用 WebGL 重新绘制，无任何视频/图片素材依赖；仅背景音乐使用《Mistletoe》音频文件。
